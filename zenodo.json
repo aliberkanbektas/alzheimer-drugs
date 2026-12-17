@@ -1,0 +1,22 @@
+{
+  "title": "Topological Indices and Physicochemical Properties of Dementia Drugs: Code and Data",
+  "description": "Code and dataset for a QSPR study testing 26 degree-based topological indices against six physicochemical descriptors for seven FDA/EMA-approved dementia drugs. Includes the PubChem retrieval and index computation script, the full analysis (partial correlation controlling for heavy atom count, Benjamini-Hochberg correction across 156 tests, leverage and Cook's distance), and the computed dataset.",
+  "upload_type": "software",
+  "creators": [
+    {
+      "name": "Bektas, Ali Berkan",
+      "orcid": "0009-0003-9305-5587",
+      "affiliation": "Bursa Uludag University, Graduate School of Natural and Applied Sciences, Department of Mathematics"
+    }
+  ],
+  "keywords": [
+    "QSPR",
+    "topological index",
+    "cheminformatics",
+    "dementia drugs",
+    "partial correlation",
+    "Cook's distance",
+    "multiple-testing correction"
+  ],
+  "access_right": "open"
+}

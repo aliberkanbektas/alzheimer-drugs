@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+title: "Topological Indices and Physicochemical Properties of Dementia Drugs: Code and Data"
+abstract: >-
+  Code and dataset for a QSPR study testing 26 degree-based topological indices
+  against six physicochemical descriptors for seven FDA/EMA-approved dementia
+  drugs.
+type: software
+authors:
+  - family-names: "Bektaş"
+    given-names: "Ali Berkan"
+    orcid: "https://orcid.org/0009-0003-9305-5587"
+    affiliation: "Bursa Uludağ University"
+license: MIT
+repository-code: "https://github.com/aliberkanbektas/alzheimer-drugs"
+keywords:
+  - QSPR
+  - topological index
+  - cheminformatics
+  - dementia drugs
