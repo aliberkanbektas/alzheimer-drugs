@@ -1,0 +1,6 @@
+# Pinned to the minimum versions the scripts were developed against.
+rdkit>=2024.3.1
+numpy>=1.26
+pandas>=2.0
+scipy>=1.11
+matplotlib>=3.8
