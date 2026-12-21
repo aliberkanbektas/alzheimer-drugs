@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this software or dataset, please cite it as below."
+title: "QSPR Modelling of Dementia Drugs with Degree-Based Topological Indices"
+abstract: >-
+  Code and data for a QSPR study in which 26 degree-based topological indices
+  are computed on the hydrogen-suppressed molecular graphs of seven FDA/EMA
+  approved dementia drugs and regressed against six physical properties. For
+  each property the index giving the highest leave-one-out cross-validated
+  coefficient of determination is reported.
+type: software
+authors:
+  - family-names: "Bektaş"
+    given-names: "Ali Berkan"
+    orcid: "https://orcid.org/0009-0003-9305-5587"
+    affiliation: "Bursa Uludag University, Department of Mathematics"
+    email: "berkanbektas@hotmail.com"
+  - family-names: "Kara Şen"
+    given-names: "Yeliz"
+    orcid: "https://orcid.org/0000-0002-8001-6082"
+    affiliation: "Bursa Uludag University, Department of Mathematics"
+  - family-names: "Sağlam Özkan"
+    given-names: "Yeşim"
+    orcid: "https://orcid.org/0000-0002-1364-5137"
+    affiliation: "Bursa Uludag University, Department of Mathematics"
+license: MIT
+repository-code: "https://github.com/aliberkanbektas/alzheimer-drugs"
+keywords:
+  - QSPR
+  - topological index
+  - degree-based topological indices
+  - Sombor index
+  - dementia drugs
+  - chemical graph theory
+  - linear regression
